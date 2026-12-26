@@ -1,0 +1,15 @@
+data/
+data_backup/
+models_backup/
+Audio_wav/
+transcripts/
+samples/
+test_samples/
+outputs/
+dataset_report/
+archive/
+*.wav
+*.joblib
+__pycache__/
+.pytest_cache/
+*.pyc
